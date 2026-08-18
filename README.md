@@ -20,7 +20,7 @@ The primary objective was to build custom hash tables from scratch to manage `Co
 * **Core Concepts:** Data Structures, Hashing Algorithms, Collision Resolution (Linear Probing / Chaining), Exception Handling
 
 ## ? Getting Started
-1. Clone the repository: `git clone https://github.com/dein-github-name/Contact-Database.git`
+1. Clone the repository: `git clone https://github.com/p4ulHash/Contact-Database.git`
 2. Open the project in IntelliJ IDEA.
 3. Run the application via the `ContactDatabase` main class to execute the internal tests and see the hash tables in action.
 
